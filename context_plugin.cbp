@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="ContextPlugin" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="64-bit">
+				<Option output="build\bin\context_plugin" imp_lib="$(TARGET_OUTPUT_DIR)$(TARGET_OUTPUT_BASENAME).a" prefix_auto="0" extension_auto="1" />
+				<Option object_output="build\obj\64" />
+				<Option type="3" />
+				<Option compiler="gcc" />
+				<Option projectCompilerOptionsRelation="0" />
+				<Compiler>
+					<Add option="-Wall" />
+					<Add option="-Wno-unknown-pragmas" />
+					<Add option="-Wno-unused-parameter" />
+					<Add option="-std=gnu++17" />
+					<Add option="-O2" />
+					<Add option="-D__WXMSW__" />
+					<Add option="-DWXUSINGDLL" />
+					<Add option="-D_UNICODE" />
+					<Add option="-DUNICODE" />
+					<Add option="-DNDEBUG" />
+					<Add option="-DCB_PRECOMP" />
+					<Add option="-DBUILDING_PLUGIN" />
+					<Add directory="..\_vendor\codeblocks_25.03\src\include" />
+					<Add directory="..\_vendor\codeblocks_25.03\src\include\tinyxml" />
+					<Add directory="..\_vendor\codeblocks_25.03\src\sdk\wxscintilla\include" />
+					<Add directory="..\_vendor\wxWidgets-3.2.6\include" />
+					<Add directory="..\_vendor\wxsetup" />
+				</Compiler>
+				<Linker>
+					<Add library="codeblocks-0" />
+					<Add library="wxmsw32u_core_gcc_custom" />
+					<Add library="wxmsw32u_aui_gcc_custom" />
+					<Add library="wxmsw32u_propgrid_gcc_custom" />
+					<Add library="wxbase32u_gcc_custom" />
+					<Add library="rpcrt4" />
+					<Add library="oleaut32" />
+					<Add library="ole32" />
+					<Add library="uuid" />
+					<Add library="winmm" />
+					<Add library="gdi32" />
+					<Add library="comctl32" />
+					<Add library="comdlg32" />
+					<Add library="shell32" />
+					<Add library="advapi32" />
+					<Add library="user32" />
+					<Add library="kernel32" />
+					<Add library="shlwapi" />
+					<Add library="version" />
+					<Add library="winspool" />
+					<Add directory="..\_vendor\libs" />
+				</Linker>
+			</Target>
+		</Build>
+		<VirtualTargets>
+			<Add alias="All" targets="64-bit;" />
+		</VirtualTargets>
+		<Extensions>
+			<code_completion />
+			<envvars />
+		</Extensions>
+		<Unit filename="build.ps1" />
+		<Unit filename="res\manifest.xml" />
+		<Unit filename="src\compile_commands.cpp" />
+		<Unit filename="src\compile_commands.h" />
+		<Unit filename="src\context_panel.cpp" />
+		<Unit filename="src\context_panel.h" />
+		<Unit filename="src\context_plugin.cpp" />
+		<Unit filename="src\context_plugin.h" />
+		<Unit filename="src\json_utils.cpp" />
+		<Unit filename="src\json_utils.h" />
+		<Unit filename="src\lsp_client.cpp" />
+		<Unit filename="src\lsp_client.h" />
+		<Unit filename="src\settings_panel.cpp" />
+		<Unit filename="src\settings_panel.h" />
+	</Project>
+</CodeBlocks_project_file>

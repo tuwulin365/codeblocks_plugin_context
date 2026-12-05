@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_plugin_manifest_file>
+    <SdkVersion major="2" minor="25" release="0" />
+    <Plugin name="ContextPlugin">
+        <Value title="Context" />
+        <Value version="1.0.0" />
+        <Value description="Shows the implementation (or, if none exists, the declaration) of the symbol the user clicks in a C/C++ editor, inside a &quot;Context&quot; page of the &quot;Logs and others&quot; panel. Symbol resolution is performed by a dedicated clangd (LSP) instance; compile_commands.json is generated automatically from the active Code::Blocks project." />
+        <Value author="" />
+        <Value authorEmail="" />
+        <Value authorWebsite="" />
+        <Value thanksTo="clangd / LLVM project" />
+        <Value license="LGPL-3.0" />
+    </Plugin>
+</CodeBlocks_plugin_manifest_file>
